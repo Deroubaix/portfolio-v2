@@ -43,7 +43,7 @@ export const work = [
     year: "2024",
     stack: "Next.js · NestJS · GraphQL · SQL",
     link: "https://possums.org/ndc-institute",
-    img: "/images/ndc-institute-website.png",
+    img: "/images/ndc-institute-website.webp",
     slug: "ndc-institute",
     note: "Online education in Neuroprotective Developmental Care: courses on breastfeeding, sleep, infant development and perinatal mental health. Rebuilt inside possums.org in 2026.",
   },
