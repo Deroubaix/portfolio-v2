@@ -273,11 +273,10 @@ export const caseStudies: readonly CaseStudy[] = [
           { k: "Client comms", v: "Translating brand instinct into scope, and saying no to what wouldn't help sales." },
           { k: "Own reviewer", v: "Reviewing my own work honestly, with checklists standing in for a second pair of eyes." },
           { k: "Scope control", v: "Shipping a strong core rather than a half-finished wishlist." },
-          { k: "After launch", v: "Ongoing support and changes, as the site is still evolving with the brand." },
+          { k: "After launch", v: "Ongoing support and changes as the site evolves with the brand. The latest round was a redesign pass focused on mobile." },
         ],
         next: [
-          "A design pass, before anything else. I made the design decisions on this one myself, and I am a developer who has never taken a design course, so the site works but it is not as strong as it could be. Mobile in particular needs rethinking rather than adjusting.",
-          "I'd also add basic analytics instrumentation on the browse-to-cart path, so design changes can be argued from data rather than taste.",
+          "Basic analytics instrumentation on the browse-to-cart path, so the next round of design changes can be argued from data rather than taste.",
         ],
       },
       {
