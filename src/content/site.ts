@@ -75,7 +75,7 @@ export const about = {
     "It began in 2017, teaching myself Swift, then took a hard turn into the web and became a career at a bootcamp in Lisbon.",
   paragraphs: [
     "Today I work across the whole stack at a start-up: interfaces and design systems on the front, Prisma, NestJS and GraphQL behind them. I like the unglamorous work: accessibility, performance, and code the next person can actually read.",
-    "Outside of work I am building The Sommelier's Ledger, a blind tasting app that walks through the systematic approach from sight to final conclusion and keeps a record of what you have tasted. It is not live yet, since mobile and testing come first, but it is the one where every decision is mine.",
+    "Outside of work I am building The Sommelier's Ledger, a practice tool for blind tasting exams. It runs the Court of Master Sommeliers grid or the WSET Level 3 one against the exam clock, scores each call once the bottle is unwrapped, and lets a study group taste the same wines together from their phones. It works in English and Portuguese and installs to a phone's home screen. It is not live yet, but it is the one where every decision is mine.",
   ],
   portrait: "/images/marisha-photo.jpeg",
 } as const;
@@ -141,7 +141,7 @@ export const projects: readonly Project[] = [
     title: "The Sommelier's Ledger",
     stack: "Next.js · Prisma · PostgreSQL",
     blurb:
-      "Practice for the Court of Master Sommeliers deductive tasting grid: five phases against the exam clock, then the sheet is saved so you can see how your calls held up once you knew the answer.",
+      "Practice for blind tasting exams: the Court of Master Sommeliers grid or the WSET Level 3 one against the exam clock, each call scored once the label is revealed, and group sessions where a study group tastes the same wines from their phones. In English and Portuguese.",
     code: "https://github.com/Deroubaix/blind-tasting-app/",
   },
   {
