@@ -72,6 +72,30 @@ $row-gutter: clamp(16px, 3vw, 34px);
         text-align: left;
       }
     }
+
+    // Phone: a long single word ("Bonaventure") ran into the year. The year
+    // drops to the second line beside the stack, and the title gets its space.
+    @include responsive($breakpoint-md) {
+      .work__title {
+        grid-column: 2 / 4;
+        font-size: clamp(20px, 6.4vw, 26px);
+      }
+
+      .work__case {
+        grid-column: 4;
+        grid-row: 1;
+      }
+
+      .work__stack {
+        grid-column: 2 / 4;
+      }
+
+      .work__year {
+        grid-column: 4;
+        grid-row: 2;
+        text-align: right;
+      }
+    }
   }
 
   &__n {
