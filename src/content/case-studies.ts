@@ -144,7 +144,7 @@ export const caseStudies: readonly CaseStudy[] = [
       },
       {
         id: "ndc-institute", n: "02", name: "NDC Institute", link: "https://possums.org/ndc-institute", img: "/images/ndc-institute-website.webp",
-        kicker: "Online education · now part of possums.org", timeline: "2024 — 2026",
+        kicker: "Online education · now part of possums.org", timeline: "2024 — ongoing",
         h1a: "Clinical training,", h1b: "delivered online.",
         intro: "NDC Institute teaches Neuroprotective Developmental Care to health professionals and educators: breastfeeding, sleep, infant development and perinatal mental health. The task was turning a serious clinical curriculum into a course platform busy practitioners could actually get through.",
         summary:
@@ -153,7 +153,7 @@ export const caseStudies: readonly CaseStudy[] = [
           { k: "Client", v: "NDC Institute" },
           { k: "My role", v: "Fullstack developer" },
           { k: "Team", v: "Design, product, engineering" },
-          { k: "Timeline", v: "2024 — 2026" },
+          { k: "Timeline", v: "2024 — ongoing" },
         ],
         problem: [
           "The audience is health professionals studying between shifts, often on a phone and often interrupted. Long-form clinical content has to be broken into pieces that survive being put down mid-lesson and picked up days later.",

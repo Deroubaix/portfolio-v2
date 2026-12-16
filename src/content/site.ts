@@ -40,7 +40,7 @@ export const work = [
   {
     n: "02",
     title: "NDC Institute",
-    year: "2024",
+    year: "2024—",
     stack: "Next.js · NestJS · GraphQL · SQL",
     link: "https://possums.org/ndc-institute",
     img: "/images/ndc-institute-website.webp",
