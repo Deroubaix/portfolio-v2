@@ -57,6 +57,26 @@
         display: flex;
         align-items: center;
         min-height: 44px;
+        // The border would sit at the bottom of the 44px box, far from the
+        // word, so on a phone the underline is drawn just under the text.
+        position: relative;
+        border-bottom: 0;
+
+        &::after {
+          content: "";
+          position: absolute;
+          inset-inline: 0;
+          top: calc(50% + 0.85em);
+          height: 1px;
+          background: transparent;
+          transition: background-color 0.2s ease;
+        }
+
+        &:hover::after,
+        &:focus-visible::after,
+        &.is-active::after {
+          background: $color-accent-decorative;
+        }
       }
     }
   }
