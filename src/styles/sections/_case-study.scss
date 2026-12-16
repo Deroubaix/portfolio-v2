@@ -411,13 +411,13 @@
     gap: clamp(18px, 3vw, 48px);
     padding: clamp(22px, 3vw, 34px) 0;
     border-top: 1px solid $color-rule-strong;
-    transition: background 0.3s ease, color 0.3s ease, padding-left 0.3s ease;
+    transition: background 0.3s ease, color 0.3s ease, padding-inline 0.3s ease;
 
     &:hover,
     &:focus-within {
       background: $color-surface-inverse;
       color: $color-text-inverse;
-      padding-left: 18px;
+      padding-inline: 18px;
 
       .cs__decision-tags {
         color: rgba($color-cream, 0.7);
