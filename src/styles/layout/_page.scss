@@ -58,8 +58,17 @@
     text-align: right;
   }
 
+  // On a phone: role and location share a line, the edition sits under them.
+  // Flex wrap, so at 320px they stack instead of overflowing.
   @include responsive($breakpoint-md) {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: $space-2xs $space-sm;
+
+    &__end {
+      flex-basis: 100%;
+    }
 
     &__center,
     &__end {
